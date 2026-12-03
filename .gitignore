@@ -1,0 +1,38 @@
+# Virtual environment Python
+.venv/
+venv/
+env/
+
+# Cache dan file Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Konfigurasi rahasia
+.env
+.env.*
+!.env.example
+
+# File sementara dan log
+*.log
+*.tmp
+
+# File editor dan sistem operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# File upload pengguna
+uploads/
+
+# Hasil training dan checkpoint YOLO
+runs/
+*.pt
+*.pth
+
+# Laporan hasil generate
+training_report.md
+training_summary.csv
+training_epochs.csv
